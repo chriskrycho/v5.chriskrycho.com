@@ -7,7 +7,7 @@ permalink: /library/reading-list/
 
 # custom value for this page only, so that searches like `rg -l0 'date: <YYYY>`
 # do not include it.
-modified: 2026-12-02T07:58:00-0700
+modified: 2026-12-08T20:13:00-0700
 
 ---
 
@@ -55,8 +55,6 @@ These are books I have actually begun reading. (You will see items move from [<b
     - [posts on the book](/library/the-examined-run/)
 
 - [<cite>The Science of Lifting</cite>][lifting-books], Greg Nuckols and Omar Isuf (new)
-
-- [<cite>The Domain of the Word: Scripture and Theological Reason</cite>](https://bookshop.org/a/21126/9780567014252), John Webster (new)
 
 - [<cite>Christ Our Salvation: Expositions and Proclamations</cite>](https://bookshop.org/a/21126/9781683594208), John Webster (ed. Daniel Bush) (new)
 
@@ -124,6 +122,8 @@ These are books I have actually begun reading. (You will see items move from [<b
 - [<cite>Resisting Therapy Culture: The Dangers of Pop Psychology and How the Church Can Respond</cite>](https://bookshop.org/a/21126/9781514012680), Matthew Loftus (new)
 
 - [<cite>What Happened to Morning Prayer?: The Service of the word As A Principal Sunday Liturgy</cite>](https://archives.anglican.ca/link/catalog3403), Alan L. Hayes and John Webster (new)
+
+- [<cite>The Domain of the Word: Scripture and Theological Reason</cite>](https://bookshop.org/a/21126/9780567014252), John Webster (new)
 
 [examined-run]: https://bookshop.org/a/21126/9780197678695
 [lifting-books]: https://www.strongerbyscience.com/art-and-science/
