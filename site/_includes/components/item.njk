@@ -39,40 +39,11 @@
 {%- set DATE_FORMAT = 'MMMM d, yyyy' %}
 {%- set TIME_FORMAT = 'HH:mm' %}
 <footer class='post-meta'>
-   <div class='post-meta-section'>
-      <div class='section-label'>Subscribe:</div>
-      <div class='section-content'>
-         <p>
-            Like what you just read? Add the <a href="/feed.xml">feed</a> to your
-            feed reader!
-         </p>
-         <form
-         action="https://buttondown.com/api/emails/embed-subscribe/sympolymathesy"
-         method="post"
-         target="popupwindow"
-         onsubmit="window.open('https://buttondown.com/sympolymathesy', 'popupwindow')"
-         class="embeddable-buttondown-form post-subscribe"
-         >
-         <label for="bd-email" class="post-subscribe__label">Or subscribe via email:</label>
-         <input type="email" name="email" id="bd-email" class="post-subscribe__input" />
-         <button type="submit" class="post-subscribe__submit">Subscribe</button>
-         </form>
-      </div>
-   </div>
 
    <div class='post-meta-section'>
       <div class='section-label'>Respond:</div>
       <div class='section-content'>
          {{ reply(title, discuss) }}
-      </div>
-   </div>
-
-   <div class='post-meta-section'>
-      <div class='section-label'>About:</div>
-      <div class='section-content'>
-         <p>
-            I’m Chris Krycho—a follower of Christ, a husband, and a dad. I’m a <a href=‘/cv/‘>software engineer</a> by trade; a theologian and <a href=‘https://music.chriskrycho.com’>composer</a> by vocation; and a writer, <a href=‘https://www.strava.com/athletes/chriskrycho’>runner and cyclist</a>, and erstwhile podcaster by hobby. <a href=“/about”>Read more</a>.
-         </p>
       </div>
    </div>
 
@@ -84,6 +55,28 @@
       </div>
    </div>
    {% endif %}
+
+   {%- if related.length > 0 -%}
+   <div class='post-meta-section'>
+      <div class='section-label'>Related:</div>
+      <ul class='section-content'>
+         {%- for item in related %}
+         <li>{{item | inlineMd | safe}}</li>
+         {%- endfor -%}
+      </ul>
+   </div>
+   {%- endif -%}
+
+   {%- if tags.length > 0 %}
+   <div class='post-meta-section'>
+      <div class='section-label'>Topics:</div>
+      <ul class='topics section-content'>
+         {%- for tag in tags %}
+         <li class='__topic'><a href='/topics/{{tag | slug}}'>{{tag}}</a></li>
+         {%- endfor -%}
+      </ul>
+   </div>
+   {%- endif %}
 
    <div class='post-meta-section'>
       <div class='section-label'>Posted:</div>
@@ -133,27 +126,35 @@
       </div>
    </div>
 
-   {%- if related.length > 0 -%}
    <div class='post-meta-section'>
-      <div class='section-label'>Related:</div>
-      <ul class='section-content'>
-         {%- for item in related %}
-         <li>{{item | inlineMd | safe}}</li>
-         {%- endfor -%}
-      </ul>
+      <div class='section-label'>Subscribe:</div>
+      <div class='section-content'>
+         <p>
+            Like what you just read? Add the <a href="/feed.xml">feed</a> to your
+            feed reader!
+         </p>
+         <form
+         action="https://buttondown.com/api/emails/embed-subscribe/sympolymathesy"
+         method="post"
+         target="popupwindow"
+         onsubmit="window.open('https://buttondown.com/sympolymathesy', 'popupwindow')"
+         class="embeddable-buttondown-form post-subscribe"
+         >
+         <label for="bd-email" class="post-subscribe__label">Or subscribe via email:</label>
+         <input type="email" name="email" id="bd-email" class="post-subscribe__input" />
+         <button type="submit" class="post-subscribe__submit">Subscribe</button>
+         </form>
+      </div>
    </div>
-   {%- endif -%}
 
-   {%- if tags.length > 0 %}
    <div class='post-meta-section'>
-      <div class='section-label'>Topics:</div>
-      <ul class='topics section-content'>
-         {%- for tag in tags %}
-         <li class='__topic'><a href='/topics/{{tag | slug}}'>{{tag}}</a></li>
-         {%- endfor -%}
-      </ul>
+      <div class='section-label'>About:</div>
+      <div class='section-content'>
+         <p>
+            I’m Chris Krycho—a follower of Christ, a husband, and a dad. I’m a <a href=‘/cv/‘>software engineer</a> by trade; a theologian and <a href=‘https://music.chriskrycho.com’>composer</a> by vocation; and a writer, <a href=‘https://www.strava.com/athletes/chriskrycho’>runner and cyclist</a>, and erstwhile podcaster by hobby. <a href=“/about”>Read more</a>.
+         </p>
+      </div>
    </div>
-   {%- endif %}
 
    <div class='post-meta-section'>
       <div class='section-label'>Support:</div>
