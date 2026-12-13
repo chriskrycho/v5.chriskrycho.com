@@ -10,12 +10,6 @@ summary: >
 
 The [About](/about/) page has the personal details; this is the deep dive on my professional background.
 
-{% note %}
-
-I’m not currently on the market, but I’m always happy to connect for the future.
-
-{% endnote %}
-
 [My résumé][resume] has the short version, and [my GitHub profile][github] paints a good picture of my work. This page is a *narrative* version. Why? Because even the best résumés leave a lot to be desired: they lack context and interpretation. If you’d like a really good idea of how I work, I think you’ll this page helpful.
 
 [resume]: https://cdn.chriskrycho.com/resume.pdf
