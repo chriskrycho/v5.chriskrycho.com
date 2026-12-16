@@ -1,16 +1,23 @@
 ---
 title: Curriculum Vitae
-subtitle: >
-    A senior engineering leader, lately focused on frameworks and languages as ratchets: tools which help other developers to build better software.
-
-summary: >
-    A senior engineering leader, lately focused on frameworks and languages as ratchets: tools which help other developers to build better software.
+subtitle: |
+    Accomplished technical leader, lately focused on architecture, programming languages, and engineering systems.
 
 ---
 
 The [About](/about/) page has the personal details; this is the deep dive on my professional background.
 
 [My résumé][resume] has the short version, and [my GitHub profile][github] paints a good picture of my work. This page is a *narrative* version. Why? Because even the best résumés leave a lot to be desired: they lack context and interpretation. If you’d like a really good idea of how I work, I think you’ll this page helpful.
+
+{% note %}
+
+I’m freshening this page up after being unexpected laid off in December 2026. While this page is in progress, see [my note][layoff] for a taste of what I did at Vanta.
+
+[layoff]: https://v5.chriskrycho.com/journal/next-role-2026-edition/
+
+{% endnote %}
+
+## Quick navigation
 
 [resume]: https://cdn.chriskrycho.com/resume.pdf
 [github]: https://github.com/chriskrycho
@@ -19,7 +26,7 @@ The [About](/about/) page has the personal details; this is the deep dive on my 
     - [Philosophy: Ratchets, Not Levers](#philosophy-ratchets-not-levers)
     - [Education](#education)
 - [<i>Work</i>](#work)—not just where I’ve worked and the tech I used, but what I brought to the table and the difference I made:
-    - [2025–present: Vanta](#2025-present-vanta)
+    - [2025–2026: Vanta](#2025-present-vanta)
     - [2024–2025: Writing and Consulting](#2024-writing-and-consulting)
     - [2023–2024: Mini-Sabbatical](#2023-2024-mini-sabbatical)
     - [2019–2023: LinkedIn](#2019-2023-linkedin)
@@ -37,7 +44,17 @@ The [About](/about/) page has the personal details; this is the deep dive on my 
 
 ## About Me
 
-I am senior software engineering leader, lately focused on programming language adoption, web framework development, and developer productivity and experience. Other long-running professional interests include <abbr title="user interface">UI</abbr>, typography, functional programming, and ethical software development.
+I am an accomplished technical leader, lately focused on scaling engineering systems. My experience includes:
+
+- platform and developer experience;
+- large migrations: hundreds of developers and millions of lines of code;
+- programming language adoption (TypeScript and Rust);
+- web framework implementation (Ember.js);
+- user interface development;
+- computational physics;
+- and real-time avionics software.
+
+Other long-running professional interests include programming languages, <abbr title="user interface">UI</abbr>, typography, functional programming, and ethical software development.
 
 Prior to my recent focus on developer experience, I have a long history with full-stack web development, spent a half decade doing systems-level programming (including avionics software and computational physics models), and earned an [undergraduate degree in physics](#undergrad) and a [master’s degree in theology](#masters). That combo has led me to care—very deeply—about the impact of software on the people who use it.
 
@@ -64,7 +81,12 @@ Unfortunately, many of these techniques enable and sustain progress only so long
 
 The real wins, then, are tools which do not require everyone to be at their best at every moment: *ratchets*, not *levers*. Levers let you move things, but if you are holding something up with a lever, you have to keep holding it—forever. A ratchet lets you drive forward motion *without* slipping back as soon as you let up on the pressure.
 
-This is why I care so much about [Rust](https://www.rust-lang.org). This is why I spent so much of the past decade working on [TypeScript](https://typescriptlang.org) adoption. This is even why I invested in the work I did on Ember Octane and [produced so much material about it](https://v5.chriskrycho.com/topics/ember). Each of those was (and is!) just such a ratchet, albeit to varying degrees and in various contexts. Rust is a particularly good example: it lets us ship faster software with fewer bugs in areas that really matter, and it enables a *lot* more people to do that kind of work than were able to do so (especially: to do so *safely* for their users) with C and C++. You can trust a junior to ship high-performance “close-to-the-metal” code written in Rust without worrying about memory safety; your team can focus more on architecture than on running valgrind. Rust is a ratchet.
+These dynamics are dramatically magnified—or exacerbated, depending on which direction you’re moving—by the use of <abbr title="large language model">LLM</abbr>-based tools.
+
+This is why I care so much about [Rust][rust]. This is why I spent so much of the past decade working on [TypeScript][ts] adoption. This is even why I invested in the work I did on Ember Octane and [produced so much material about it](https://v5.chriskrycho.com/topics/ember). Each of those was (and is!) just such a ratchet, albeit to varying degrees and in various contexts. Rust is a particularly good example: it lets us ship faster software with fewer bugs in areas that really matter, and it enables a *lot* more people to do that kind of work than were able to do so (especially: to do so *safely* for their users) with C and C++. You can trust a junior to ship high-performance “close-to-the-metal” code written in Rust without worrying about memory safety; your team can focus more on architecture than on running valgrind. Rust is a ratchet.
+
+[rust]: https://www.rust-lang.org
+[ts]: https://typescriptlang.org
 
 Ratchets are incremental improvements, not silver bullets. So was structured programming, though. A change does not have to be a silver bullet to be valuable. It just has to make for better software—and critically, better software that does not require you to be always at your best. Fewer `SEGFAULT`s and fewer vulnerabilities as a result of memory safety is good. Fewer cases of “`undefined` is not a function” is good. [Faster cycle times](https://v4.chriskrycho.com/2018/scales-of-feedback-time-in-software-development.html) on identifying and fixing bugs is good.
 
@@ -76,9 +98,9 @@ Ratchets are incremental improvements, not silver bullets. So was structured pro
 
 ## Work
 
-### 2025–present: Vanta
+### 2025–2026: Vanta
 
-I currently work at [Vanta](https://www.vanta.com), helping improve our developer experience and making our developers more effective.
+From **April 2025–August 2026**, I was a Staff Software Engineer at Vanta. In **August 2026**, I was promoted to Principal Software Engineer; then I was laid off (along with 16% of the company) in **December 2026**. at [Vanta](https://www.vanta.com), helping improve our developer experience and making our developers more effective.
 
 ### 2024–2025: Writing and Consulting
 
