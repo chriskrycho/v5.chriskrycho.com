@@ -34,4 +34,7 @@ See also:
 [yes]: https://unsung.aresluna.org/a-thousand-yeses-for-every-yes/
 [friction]: https://blog.jim-nielsen.com/2026/absorbing-friction/
 
-[^1]: This was last week, before I got laid off. I should have published it over the weekend! _C’est la vie_, I suppose!
+[^1]: This was last week, before I got [laid off][layoff]. I should have published it over the weekend! _C’est la vie_, I suppose!
+
+[layoff]: https://v5.chriskrycho.com/journal/next-role-2026-edition/
+
