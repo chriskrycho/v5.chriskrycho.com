@@ -9,13 +9,14 @@ The [About](/about/) page has the personal details; this is the deep dive on my 
 
 [My résumé][resume] has the short version, and [my GitHub profile][github] paints a good picture of my work. This page is a *narrative* version. Why? Because even the best résumés leave a lot to be desired: they lack context and interpretation. If you’d like a really good idea of how I work, I think you’ll this page helpful.
 
-{% note %}
+{% callout %}
 
-I’m freshening this page up after being unexpected laid off in December 2026. While this page is in progress, see [my note][layoff] for a taste of what I did at Vanta.
+**Note:** I’m working on updating this page up after being unexpectedly [laid off][layoff] in December 2026. While this page is in progress, see [my résumé][resume] and my [layoff note][layoff] for a taste of what I did at Vanta.
 
+[resume]: https://cdn.chriskrycho.com/resume.pdf
 [layoff]: https://v5.chriskrycho.com/journal/next-role-2026-edition/
 
-{% endnote %}
+{% endcallout %}
 
 ## Quick navigation
 
