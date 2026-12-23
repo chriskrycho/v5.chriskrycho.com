@@ -42,7 +42,11 @@ If you would like to follow my writing, you can subscribe via feed or email. I m
 
 </table>
 
-If you prefer to get emailed when I post, you can subscribe to either [every post](https://buttondown.email/sympolymathesy) or [a weekly digest](https://buttondown.email/sympolymathesy-digest).
+If you prefer to get emailed when I post, you can subscribe to either [every post][email] or [a weekly digest][digest], and posts are also syndicated [on Substack][substack].
+
+[email]: https://buttondown.email/sympolymathesy
+[digest]: https://buttondown.email/sympolymathesy-digest
+[substack]: https://chriskrycho.substack.com
 
 {% include 'blocks/buttondown.njk' %}
 
@@ -53,7 +57,7 @@ You can also find me around the web in various contexts. In alphabetical order, 
 - [Bluesky](https://bsky.app/profile/chriskrycho.com)
 - [LinkedIn](http://linkedin.com/in/chriskrycho/)
 - [Mastodon](https://mastodon.social/@chriskrycho)
-- [Twitter](https://twitter.com/chriskrycho)
+- [X (née Twitter)](https://x.com/chriskrycho)
 
 For my open source software:
 
