@@ -4,6 +4,10 @@ subtitle: |
     Why this site and my music site both now get cross-posted to Substack, and thoughts on syndication more generally.
 
 date: 2026-12-23T13:49:00-0700
+updated: 2026-12-23T14:00:00-0700
+updates:
+  - at: 2026-12-23T14:00:00-0700
+    changes: Set the record straight on Substack’s feed imports.
 
 tags:
     - site meta
@@ -39,6 +43,14 @@ For (2), I am just using Substack’s [feed import][feed-import] for this, with
 
 [feed-import]: https://support.substack.com/hc/en-us/articles/360037830351-How-do-I-import-my-posts-from-another-platform-such-as-Mailchimp-WordPress-Medium-or-Ghost
 [link-home]: https://github.com/chriskrycho/v5.chriskrycho.com/blob/e2bb80cc649fa33a1f3ab6e7ad53244aa446ab0c/site/_includes/components/atom.njk#L48-L51
+
+{% callout %}
+
+**Edit:** Well, it turns out that that simply doesn’t work: it’s actually a one-time import, *not* support for an ongoing syndication workflow. Because of course it isn’t. Because, again, Substack wants to own your content. Thanks, I hate it.
+
+I guess I’ll iterate on this. Probably what I’ll do is do a weekly syndication email for the main website and copy over music posts. I don’t love it.
+
+{% endcallout %}
 
 Outside my [regular social media fasts][fasting], I will also continue to share my posts pretty much everywhere:
 
