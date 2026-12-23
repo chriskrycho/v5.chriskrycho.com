@@ -1,4 +1,4 @@
-{%- macro entries(items, config, includeReplyViaEmail = true, includeThanksForReading = true) -%}
+{%- macro entries(items, config, includeReplyViaEmail = true, includeThanksForReading = true, inject_source_url = false) -%}
    {# invalid without date #}
    {%- if items is not undefined and items.length > 0 -%}
       {%- for item in items | withValidDate | take(25) -%}
@@ -45,6 +45,10 @@
             <summary type="html">{{- summary -}}</summary>
             <content type="html">
                <![CDATA[
+                  {%- if inject_source_url -%}
+                  <p><strong>Note:</strong> This was originally posted at <a href="{{url}}" rel="canonical">{{url}}</a>.</p>
+                  {%- endif -%}
+
                   {%- if item.data.feedOnly -%}
                   <p><em>Psst: this is a feed-only item which will <em>never</em> appear on the regular site!</em></p>
                   {%- endif -%}

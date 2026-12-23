@@ -1,0 +1,21 @@
+---
+title: Email Feed
+permalink: /feed-for-substack.xml
+standalonePage: true
+eleventyExcludeFromCollections: true
+---
+
+{%- import 'components/atom.njk' as atom -%}
+
+{%- extends 'feed.njk' -%}
+
+   {%- block entries -%}
+   {%- set items = collections.live | excludingStandalonePages | shouldSendEmail -%}
+   {{-atom.entries(
+      items,
+      config,
+      includeReplyViaEmail=false,
+      includeThanksForReading=true,
+      inject_source_url=true
+   )-}}
+{%- endblock entries -%}
