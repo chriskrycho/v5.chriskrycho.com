@@ -27,7 +27,7 @@ The [About](/about/) page has the personal details; this is the deep dive on my 
     - [Philosophy: Ratchets, Not Levers](#philosophy-ratchets-not-levers)
     - [Education](#education)
 - [<i>Work</i>](#work)—not just where I’ve worked and the tech I used, but what I brought to the table and the difference I made:
-    - [2025–2026: Vanta](#2025-present-vanta)
+    - [2025–2026: Vanta](#2025-2026-vanta)
     - [2024–2025: Writing and Consulting](#2024-writing-and-consulting)
     - [2023–2024: Mini-Sabbatical](#2023-2024-mini-sabbatical)
     - [2019–2023: LinkedIn](#2019-2023-linkedin)
@@ -101,7 +101,16 @@ Ratchets are incremental improvements, not silver bullets. So was structured pro
 
 ### 2025–2026: Vanta
 
-From **April 2025–August 2026**, I was a Staff Software Engineer at Vanta. In **August 2026**, I was promoted to Principal Software Engineer; then I was laid off (along with 16% of the company) in **December 2026**. at [Vanta](https://www.vanta.com), helping improve our developer experience and making our developers more effective.
+From **April 2025–August 2026**, I was a Staff Software Engineer at at [Vanta](https://www.vanta.com). In **August 2026**, I was promoted to Principal Software Engineer; then I was laid off (along with 16% of the company) in **December 2026**. I spent my time there scaling and improving developer experience and leading the Platform engineering organization as a whole.
+
+It’s no exaggeration to say that Vanta’s engineering system would have been dead in the water multiple separate times without my work in that timespan:
+
+- When I got to Vanta, it had the worst TypeScript type checking performance problems I’ve ever seen. Changing files would make the language server lock up for 45 seconds or more—sometimes it would just crash—before becoming responsive again. Today it’s as snappy as it is in any other codebase.
+
+- When I got to Vanta, the codebase was multiple big balls of mud. I led the teams that turned those into a well-modularized set of packages that engineers (and LLMs) can work on quickly and effectively, even as the codebase doubled in size this year. (7<abbr title="million lines of code">MLOC</abbr> → 14<abbr>MLOC<? of TypeScript alone!)
+
+- In late 2025, our <abbr title="continuous integration">CI</abbr> system was falling over, barely able to keep up with a hundred <abbr title="pull request">PR</abbr>s a day. By late 2026, we were shipping over 1,000 <abbr>PR</abbr>s per day, clearing 6,000 <abbr>PR</abbr>s in a week. Our tests are faster and more stable; we moved our build system from Turborepo to Bazel; we dramatically reduced our linting times—you name it, I led it.
+
 
 ### 2024–2025: Writing and Consulting
 
