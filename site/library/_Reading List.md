@@ -756,7 +756,7 @@ These are books I have started at some point but have (at least for now!) put as
 
 - [<cite>The Witchwood Crown</cite>](https://bookshop.org/a/21126/9780756414399), Tad Williams (new)
 
-    I really enjoyed the original trilogy and a friend recommended this highly as a follow-up, but I just couldn’t get into it. After two or three separate attempts, after which I had made my way to only about the 2⁄3 mark, and simply wasn’t interested in what came next. I bailed.
+    I really enjoyed the original trilogy and a friend recommended this highly as a follow-up, but I just couldn’t get into it. After two or three separate attempts, after which I had made my way to only about the <span class="frac">2⁄3</span> mark, and simply wasn’t interested in what came next. I bailed.
 
 - [<cite>Lower than the Angels: A History of Sex and Christianity
     </cite>](https://bookshop.org/a/21126/9781984878670), Diarmaid MacCulloch (new)
