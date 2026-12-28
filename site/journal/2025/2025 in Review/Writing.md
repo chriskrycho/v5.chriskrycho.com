@@ -2,7 +2,7 @@
 title: >
   2025 in Review: Writing
 subtitle: >
-  Another year of writing a good-sized book‘s worth of words… and also contributing to a major revision of a book.
+  Another year of writing a good-sized book’s worth of words… and also contributing to a major revision of a book.
 
 date: 2025-12-31T17:21:00-0700
 
@@ -16,7 +16,7 @@ qualifiers:
 
   context: |
     For many years now, I have made it my habit to write up one of these summaries. In this case, I have tried to make it a bit more digestible by breaking into smaller chunks. All of the posts are available at the [2025 in Review][series] series page.
-    
+
     [series]: https://v5.chriskrycho.com/journal/2025-in-review/
 
 ---
