@@ -7,7 +7,7 @@ permalink: /library/reading-list/
 
 # custom value for this page only, so that searches like `rg -l0 'date: <YYYY>`
 # do not include it.
-modified: 2026-12-27T15:21:00-0700
+modified: 2026-12-27T19:02:00-0700
 
 ---
 
@@ -60,8 +60,7 @@ These are books I have actually begun reading. (You will see items move from [<b
 
 - [<cite>Athanasius</cite>](https://bookshop.org/a/21126/9780801039423), Peter Leithart (new)
 
-- [<cite>Lower than the Angels: A History of Sex and Christianity
-</cite>](https://bookshop.org/a/21126/9781984878670), Diarmaid MacCulloch (new)
+- [<cite>The Front Runner:The Life of Steve Prefontaine</cite>](https://bookshop.org/a/21126/9780063348974), Brendan O'Meara (new)
 
 
 ### Fiction
@@ -757,6 +756,12 @@ These are books I have started at some point but have (at least for now!) put as
 - [<cite>The Witchwood Crown</cite>](https://bookshop.org/a/21126/9780756414399), Tad Williams (new)
 
     I really enjoyed the original trilogy and a friend recommended this highly as a follow-up, but I just couldn’t get into it. After two or three separate attempts, after which I had made my way to only about the 2⁄3 mark, and simply wasn’t interested in what came next. I bailed.
+
+- [<cite>Lower than the Angels: A History of Sex and Christianity
+    </cite>](https://bookshop.org/a/21126/9781984878670), Diarmaid MacCulloch (new)
+
+    I started reading this on a friend’s recommendation, and I can see why said friend recommended it. The subject matter is interesting. The delivery, though, was a particularly kind of annoying I have come to associate with a certain kind of left-leaning historian writing about Christians in history with this assumed sense of superiority and looking-down-their-nose at those benighted people who *don’t realize* just how *wild* and *varied* the views of people in the *past* were not to mention how their own point of view is just *so very parochial*. It grated. Yes, there have been lots of varying views on sex and sexuality in the past, and also yes, many Christians know this, and no, it’s not quite the gotcha that you think it is that Jesus never explicitly addressed homosexuality. Perhaps some other time I’ll have the energy to push through the tiresomeness of this in the interest of absorbing what interesting things it has to say, but not right now.
+
 
 [^kurzweil]: This is where it is for a reason. Don’t @ me.
 
