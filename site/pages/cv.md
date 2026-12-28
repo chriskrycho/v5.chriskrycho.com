@@ -9,12 +9,18 @@ The [About](/about/) page has the personal details; this is the deep dive on my 
 
 [My résumé][resume] has the short version, and [my GitHub profile][github] paints a good picture of my work. This page is a *narrative* version. Why? Because even the best résumés leave a lot to be desired: they lack context and interpretation. If you’d like a really good idea of how I work, I think you’ll this page helpful.
 
+[resume]: https://cdn.chriskrycho.com/resume.pdf
+
 {% callout %}
 
-**Note:** I’m working on updating this page up after being unexpectedly [laid off][layoff] in December 2026. While this page is in progress, see [my résumé][resume] and my [layoff note][layoff] for a taste of what I did at Vanta.
+**I’m actively on the market and have time for consulting roles after being unexpectedly [laid off][layoff] in December 2026.**
 
-[resume]: https://cdn.chriskrycho.com/resume.pdf
+I am a very effective engineering leader: I excel at fixing broken engineering systems and nightmare codebases. I also have a track record of building robust software foundations, including as a major open source contributor. I am particularly capable with TypeScript and Rust—see below for the details.
+
+*[Reach out][hire-me] if you could use my particular brand of expertise!*
+
 [layoff]: https://v5.chriskrycho.com/journal/next-role-2026-edition/
+[hire-me]: mailto:hello@chriskrycho.com?subject=Working%20together
 
 {% endcallout %}
 
