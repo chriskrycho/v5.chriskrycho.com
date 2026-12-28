@@ -1,6 +1,7 @@
 // Sabon Roman
 @font-face {
    font-family: 'Sabon';
+   font-feature-settings: 'frac';
    font-display: fallback;
    src:
       url('/assets/fonts/93780186-d6b9-4d46-9d64-29b5bd1d4d3a.woff2') format('woff2'),
@@ -12,6 +13,7 @@
 // Sabon italic
 @font-face {
    font-family: 'Sabon';
+   font-feature-settings: 'frac';
    font-display: fallback;
    src:
       url('/assets/fonts/fc05ab8c-00f2-4a77-9616-8c133f634734.woff2') format('woff2'),
@@ -23,6 +25,7 @@
 // Sabon bold
 @font-face {
    font-family: 'Sabon';
+   font-feature-settings: 'frac';
    font-display: fallback;
    src:
       url('/assets/fonts/6fe30a8e-027f-400f-9a5d-3dc81216ff29.woff2') format('woff2'),
@@ -34,6 +37,7 @@
 // Sabon bold italic
 @font-face {
    font-family: 'Sabon';
+   font-feature-settings: 'frac';
    font-display: fallback;
    src:
       url('/assets/fonts/e63fe280-cddb-418d-91f2-c1511de50941.woff2') format('woff2'),
