@@ -7,7 +7,7 @@ permalink: /library/reading-list/
 
 # custom value for this page only, so that searches like `rg -l0 'date: <YYYY>`
 # do not include it.
-modified: 2026-12-27T19:02:00-0700
+modified: 2026-12-28T07:09:00-0700
 
 ---
 
@@ -69,7 +69,6 @@ These are books I have actually begun reading. (You will see items move from [<b
 
 - [<cite>Watership Down</cite>](https://bookshop.org/a/21126/9780743277709), Richard Adams (new)
 
-- [<cite>Neuromancer</cite>](https://bookshop.org/a/21126/9780441007462), William Gibson (new)
 
 
 ### Poetry
@@ -156,6 +155,8 @@ These are books I have actually begun reading. (You will see items move from [<b
 - [<cite>Eternity’s Tomb</cite>](https://bookshop.org/a/21126/9781915998026), Dan Moren (new)
 
 - [<cite>Starter Villain</cite>](https://bookshop.org/a/21126/9781250879394), John Scalzi (new)
+
+- [<cite>Neuromancer</cite>](https://bookshop.org/a/21126/9780441007462), William Gibson (new)
 
 
 ## 2025
