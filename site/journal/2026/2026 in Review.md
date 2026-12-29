@@ -26,7 +26,7 @@ So here we are at the end of another year. As is my habit—fair, at this point,
 
 - [Writing](#writing "Writing"): *I only wrote a novella instead of a door-stopper this year. Sorry/not sorry?*
 - [Reading](#reading "Reading"): *I suppose 34 books isn’t terrible, but it’s not what I wanted to get to, either!*
-- [Health *&* Fitness](#health--fitness "Health & Fitness"): *Two marathons (well, three, but I wasn’t racing one of them) and a bunch of other wins. I’m healthy, thank goodness.*
+- [Health *&* Fitness](#health-fitness "Health & Fitness"): *Two marathons (well, three, but I wasn’t racing one of them) and a bunch of other wins. I’m healthy, thank goodness.*
 - [Music](#music "Music"): *Just go read [the newsletter issue](https://music.chriskrycho.com/newsletter/december-2026-year-of-quiet-composing/).*
 - [Professional](#professional "Professional"): *A roller-coaster, to say the least.*
 - [The Rest of Life](#the-rest-of-life "The Rest of Life"): *In which I do the equivalent of the family Christmas letter.* If you’re here to hear about the family, just skip to that part!
