@@ -1,5 +1,6 @@
 ---
 title: 2026 in Review
+subtitle: It was a good year! I’m grateful.
 
 date: 2026-12-29T09:00:00-0700
 
